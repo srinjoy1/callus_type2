@@ -43,6 +43,11 @@ npm install
 
 # 2. Run local development server
 npm run dev
+
+#if any changes happens in frontend 
+npm run build
+#then
+npm run dev 
 ```
 
 Open [http://localhost:3000](http://localhost:3000) in your browser.
